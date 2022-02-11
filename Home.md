@@ -101,7 +101,10 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 
  ## Planning prévisionnel 		 
 
-	 
+![image](https://user-images.githubusercontent.com/70956278/153682152-48e0b092-5091-4c7a-b8d8-67bcfe09268c.png)
+
+
+ 	 
 
  ##  Spécifications techniques  			
 
@@ -124,8 +127,4 @@ Le framework angular 13 pour l'interface utilisateur qui concerne la partie visu
 
 L’application développée sera accessible depuis un ordinateur, via un navigateur Web. 
 
-##  Planning prévisionnel
-![image](https://user-images.githubusercontent.com/70956278/153682152-48e0b092-5091-4c7a-b8d8-67bcfe09268c.png)
 
-
- 
