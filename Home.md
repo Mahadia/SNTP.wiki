@@ -83,7 +83,7 @@ L’équipe projet chargée de développer la solution SNTP se compose comme sui
 
  **Ali   BOURKHALEIFA** : Développeur Frontend (IHM). 	 
 
- **Andrew 	O’SHEI** : Développeur backend (Solution IA). 	 
+ **Andrew 	O’SHEI** : MOE . 	 
 
  **Ulrick 	BLAVIN** : Développeur backend (Solution IA). 
 
@@ -91,7 +91,7 @@ L’équipe projet chargée de développer la solution SNTP se compose comme sui
 
  **Anas ELYASSAI** : 	web designer. 
 
- **Ikrame 	EITTACHE**: MOE. 
+ **Ikrame 	EITTACHE**: Développeuse Backend. 
 
  **Amelie 	PSYCHE**: Tests et intégration. 
 
