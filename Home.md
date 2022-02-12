@@ -93,7 +93,7 @@ L’équipe projet chargée de développer la solution SNTP se compose comme sui
 
  **Ikrame 	EITTACHE**: Développeur backend (Solution IA). 
 
- **Amelie 	PSYCHE**: Test et intégration. 
+ **Amelie 	PSYCHE**: Tests et intégration. 
 
  
 L’équipe intervient sur toutes les phases du projet, notamment la conception, la réalisation de l’architecture du site, la phase de développement/tests et de validation du projet.  
@@ -101,7 +101,7 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 
  ## Planning prévisionnel 		 
 
-![image](https://user-images.githubusercontent.com/70956278/153709958-fee1f619-53fe-42f1-939f-1deabc6200cc.png)
+![image](https://user-images.githubusercontent.com/70956278/153710449-fda52634-a73a-40ba-b1a6-9276ffd17d5b.png)
 
 
 
