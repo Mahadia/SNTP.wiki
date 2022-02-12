@@ -101,7 +101,8 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 
  ## Planning prévisionnel 		 
 
-![image](https://user-images.githubusercontent.com/70956278/153682152-48e0b092-5091-4c7a-b8d8-67bcfe09268c.png)
+![image](https://user-images.githubusercontent.com/70956278/153709958-fee1f619-53fe-42f1-939f-1deabc6200cc.png)
+
 
 
  	 
