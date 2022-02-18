@@ -41,10 +41,15 @@ Le backend refait automatiquement l'apprentissage périodique du modèle d'IA (e
 ## ** Contrainte du projet :** 		 
 
  
+Contraintes liée au temps : 
+On a établit un diagramme de Grant afin de vous présenter concrètement la manière dont nous allons travaillé.
+L'équipe travaille sous des contraintes de temps très serrées, cela peut entraîner une solution de qualité inférieure ou des fonctionnalités manquantes dans le produit final.
+Nous avons plusieurs projets en cours et cela peut affecter notre travail quotidien dans le projet actuel. 
 
-L'équipe travaille sous des contraintes de temps serrées, cela peut entraîner une solution de qualité inférieure ou des fonctionnalités manquantes dans le produit final.  
+Contrainte lié au budget :
+Nous estimons une rémunération supérieure de 30 qui est de 40 euros par heure du temps que chacun de nous aura consacré dans le projet. Ce qui fait un total de budget de 8120 euros.
 
-La performance initiale du modèle prédictif sera limitée par la taille et la qualité de l'ensemble de données initial. 
+
 
  
  
