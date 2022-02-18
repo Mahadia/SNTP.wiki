@@ -49,6 +49,7 @@ Nous avons plusieurs projets en cours et cela peut affecter notre travail quotid
 Contrainte lié au budget :
 Nous estimons une rémunération supérieure à 30 qui est de 40 euros par heure du temps que chacun de nous aura consacré dans le projet. 
 Ce qui fait un total de budget de 8120 euros pour la réalisation complète du projet.
+Pour le matériel et ainsi que nous fournisseur cela fera un total de 10 000 euros pour vous livrer un travail de qualité.
 
 
 
