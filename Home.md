@@ -47,7 +47,8 @@ L'équipe travaille sous des contraintes de temps très serrées, cela peut entr
 Nous avons plusieurs projets en cours et cela peut affecter notre travail quotidien dans le projet actuel. 
 
 Contrainte lié au budget :
-Nous estimons une rémunération supérieure de 30 qui est de 40 euros par heure du temps que chacun de nous aura consacré dans le projet. Ce qui fait un total de budget de 8120 euros.
+Nous estimons une rémunération supérieure à 30 qui est de 40 euros par heure du temps que chacun de nous aura consacré dans le projet. 
+Ce qui fait un total de budget de 8120 euros pour la réalisation complète du projet.
 
 
 
