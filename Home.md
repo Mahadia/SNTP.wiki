@@ -41,12 +41,11 @@ Le backend refait automatiquement l'apprentissage périodique du modèle d'IA (e
 ## ** Contrainte du projet :** 		 
 
  
-**Contraintes liée au temps :**
-On a établit un diagramme de Gantt afin de vous présenter concrètement la manière dont nous allons travailler.
-L'équipe travaille sous des contraintes de temps très serrées, cela peut entraîner une solution de qualité inférieure ou des fonctionnalités manquantes dans le produit final.
-Nous avons plusieurs projets en cours et cela peut affecter notre travail quotidien dans le projet actuel. 
 
-**Contrainte lié au budget :**
+On a établit un diagramme de Gantt afin de vous présenter concrètement la manière dont nous allons travailler.
+L'équipe travaille sous des contraintes  très serrées, cela peut entraîner une solution de qualité inférieure ou des fonctionnalités manquantes dans le produit final.
+Nous avons plusieurs projets en cours et cela peut affecter notre travail quotidien dans le projet actuel. 
+Pour la mise en place du projet nous souhaitons un budget de 10000 Euros.
 Nous estimons une rémunération supérieure à 30 qui est de 40 euros par heure du temps que chacun de nous aura consacré dans le projet. 
 Ce qui fait un total de budget de 8120 euros pour la réalisation complète du projet.
 Pour le matériel et ainsi que nos fournisseurs cela fera un total de 10 000 euros pour vous livrer un travail de qualité.
