@@ -42,7 +42,7 @@ Le backend refait automatiquement l'apprentissage périodique du modèle d'IA (e
 
  
 **Contraintes liée au temps :**
-On a établit un diagramme de Grant afin de vous présenter concrètement la manière dont nous allons travailler.
+On a établit un diagramme de Gantt afin de vous présenter concrètement la manière dont nous allons travailler.
 L'équipe travaille sous des contraintes de temps très serrées, cela peut entraîner une solution de qualité inférieure ou des fonctionnalités manquantes dans le produit final.
 Nous avons plusieurs projets en cours et cela peut affecter notre travail quotidien dans le projet actuel. 
 
