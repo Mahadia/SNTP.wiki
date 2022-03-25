@@ -117,7 +117,10 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 
  ## Choix technologiques 
 
-Les choix technologiques contribuent dans le bon déroulement du projet. Ils vont dépendre de la complexité du projet ainsi que des ressources disponibles pour réaliser la solution. Les choix faits concernent les deux parties de l’application web : 
+L’interface graphique a été effectuée avec le framework Angular open-source avec TypeScript. Angular et TypeScript ont été choisis par notre équipe de développement pour plusieurs raisons :
+Angular permet de créer des applications web modernes et dynamiques.
+La structure de projet appliquée par Angular et TypeScript est bien adaptée au développement en équipe.
+Son utilisation dans les produits Google (et de nombreuses autres applications Web) donne l'assurance que le cadre est à la fois fiable et de qualité professionnelle.
 
  ## Le back-End : 
 
