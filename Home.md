@@ -115,7 +115,7 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 
  ##  Spécifications techniques  			
 
- ## Choix technologiques 
+ # Choix technologiques 
 
 
 
