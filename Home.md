@@ -117,24 +117,19 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 
  ## Choix technologiques 
 
-L’interface graphique a été effectuée avec le framework Angular open-source avec TypeScript. Angular et TypeScript ont été choisis par notre équipe de développement pour plusieurs raisons :
-Angular permet de créer des applications web modernes et dynamiques.
-La structure de projet appliquée par Angular et TypeScript est bien adaptée au développement en équipe.
-Son utilisation dans les produits Google (et de nombreuses autres applications Web) donne l'assurance que le cadre est à la fois fiable et de qualité professionnelle.
+
 
  ## Le back-End : 
 
-Un serveur (local) pour Les tests.
+Le backend est codé en Python 3, un langage de programmation interprété. Ce langage a été choisi pour sa compatibilité croisée avec Tensorflow (utilisé pour développer notre modèle d'IA) et Flask, le framework backend de notre choix. Flask a été choisi comme framework backend car il est à la fois léger et efficace, tout en conservant une qualité de performance qui a été démontrée dans une variété d'applications professionnelles (Netflix, Uber et Airbnb). Flask et Python fonctionnent comme l'interface entre le frontend et notre modèle de classification de texte basé sur l'IA. Flask a permis à notre équipe de développement d'implémenter l'API REST standard de l'industrie pour contrôler le flux de messages entre le frontend et le backend. L'API REST garantit que notre solution fonctionnera sur tous les principaux navigateurs Web de manière sécurisée et fiable.
 
-L'utilisation de python pour le développement du modèle IA.
-
-Le langage Javascript pour le développement de L'API rest.
    
 
 ##  Le front-End :
 
-Le framework angular 13 pour l'interface utilisateur qui concerne la partie visuelle du site. 
-
-L’application développée sera accessible depuis un ordinateur, via un navigateur Web. 
+L’interface graphique a été effectuée avec le framework Angular open-source avec TypeScript. Angular et TypeScript ont été choisis par notre équipe de développement pour plusieurs raisons :
+Angular permet de créer des applications web modernes et dynamiques.
+La structure de projet appliquée par Angular et TypeScript est bien adaptée au développement en équipe.
+Son utilisation dans les produits Google (et de nombreuses autres applications Web) donne l'assurance que le cadre est à la fois fiable et de qualité professionnelle.
 
 
