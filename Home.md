@@ -110,10 +110,7 @@ L’équipe intervient sur toutes les phases du projet, notamment la conception,
 ![image](https://user-images.githubusercontent.com/70956278/153710449-fda52634-a73a-40ba-b1a6-9276ffd17d5b.png)
 
 
-
- 	 
-
- ##  Spécifications techniques  			
+ 			
 
  # Choix technologiques 
 
