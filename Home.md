@@ -91,13 +91,13 @@ L’équipe projet chargée de développer la solution SNTP se compose comme sui
 
  **Andrew 	O’SHEI** : MOE . 	 
 
- **Ulrick 	BLAVIN** : Développeur backend (Solution IA). 
+ **Ulrick 	BLAVIN** :  AMOA. 
 
 **Moussa 	KONE** : Assistant AMOA. 
 
  **Anas ELYASSAI** : 	web designer. 
 
- **Ikrame 	EITTACHE**: Formatrice et rédactrice. 
+ **Ikrame 	EITTACHE**: Développeur Backend. 
 
  **Amelie 	PSYCHE**: Tests et intégration. 
 
