@@ -60,7 +60,8 @@ La structure de projet appliquée par Angular et TypeScript est bien adaptée au
 Son utilisation dans les produits Google (et de nombreuses autres applications Web) donne l'assurance que le cadre est à la fois fiable et de qualité professionnelle.
 
 
-![Angular_full](https://user-images.githubusercontent.com/70956278/162555865-50357983-2936-4ea8-a09a-8fcf61811edf.png)
+![angular](https://user-images.githubusercontent.com/70956278/162556257-87029c63-0e85-45d6-9329-1f5fbb541031.png)
+
 
 
 ![Typescript](https://user-images.githubusercontent.com/70956278/162555873-11023c4b-fa2f-4d21-858c-bbb1f5e13487.png)
@@ -73,7 +74,8 @@ Son utilisation dans les produits Google (et de nombreuses autres applications W
 
 Le backend est codé en Python 3, un langage de programmation interprété. Ce langage a été choisi pour sa compatibilité croisée avec Tensorflow (utilisé pour développer notre modèle d'IA) et Flask, le framework backend de notre choix. Flask a été choisi comme framework backend car il est à la fois léger et efficace, tout en conservant une qualité de performance qui a été démontrée dans une variété d'applications professionnelles (Netflix, Uber et Airbnb). Flask et Python fonctionnent comme l'interface entre le frontend et notre modèle de classification de texte basé sur l'IA. Flask a permis à notre équipe de développement d'implémenter l'API REST standard de l'industrie pour contrôler le flux de messages entre le frontend et le backend. L'API REST garantit que notre solution fonctionnera sur tous les principaux navigateurs Web de manière sécurisée et fiable.
 
-![Python-logo](https://user-images.githubusercontent.com/70956278/162555846-43b0e688-3762-409b-a61b-f5c830dbd6af.png) ![flask](https://user-images.githubusercontent.com/70956278/162555857-7c36be0a-a547-4941-bfae-d0a3180a2be6.png)
+
+![pyth](https://user-images.githubusercontent.com/70956278/162556515-04f890f6-2290-4892-aeab-fff7d8fe41c8.jpg) ![flask](https://user-images.githubusercontent.com/70956278/162555857-7c36be0a-a547-4941-bfae-d0a3180a2be6.png)
 
 
 # **L’intelligence artificielle**
